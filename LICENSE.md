@@ -45,12 +45,14 @@ Weitergeben darfst du stets den **Link** auf die offizielle Downloadseite:
 Die Software verarbeitet personenbezogene Daten **ausschließlich lokal** auf
 deinem Gerät, verschlüsselt mit einem von dir vergebenen Master-Passwort. Es
 findet keine Übertragung an den Lizenzgeber oder an Dritte statt; es gibt keine
-Telemetrie. Der einzige Netzwerkzugriff der Software ist die von dir manuell
-ausgelöste Update-Prüfung. Sie ruft die Nummer der neuesten veröffentlichten
-Version bei GitHub ab; personenbezogene Daten oder Kennungen aus der Software
-werden dabei nicht übertragen. Wie bei jedem Abruf einer Internetseite ist dem
+Telemetrie. Der einzige Netzwerkzugriff der Software ist die Update-Prüfung,
+die bei jedem Start und auf deinen Wunsch hin läuft. Sie ruft die Nummer der
+neuesten veröffentlichten Version bei GitHub ab; personenbezogene Daten oder
+Kennungen aus der Software werden dabei nicht übertragen, und es wird nichts
+automatisch heruntergeladen. Wie bei jedem Abruf einer Internetseite ist dem
 abgerufenen Dienst dabei die IP-Adresse deines Anschlusses technisch bekannt.
-Die Funktion ist optional und kann ungenutzt bleiben.
+Ohne Internetverbindung entfällt die Prüfung; die Software arbeitet dann
+unverändert.
 
 Legst du den Datenordner selbst in einen Cloud-Speicher (z. B. iCloud,
 OneDrive, Dropbox), überträgt nicht die Software, sondern der Dienst deiner Wahl
